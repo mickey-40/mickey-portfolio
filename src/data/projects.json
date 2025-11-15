@@ -1,0 +1,75 @@
+[
+  {
+    "name": "CareerMatch AI \u2013 Resume Analyzer",
+    "tagline": "Android + NLP service that scores r\u00e9sum\u00e9s vs job descriptions and suggests improvements.",
+    "stack": [
+      "Android",
+      "Jetpack Compose",
+      "Python",
+      "FastAPI",
+      "Firebase"
+    ],
+    "image": "/CareerMatchAI.png",
+    "repo": "https://github.com/mickey-40/CareerMatch-AI-Capstone-",
+    "demo": "https://wgu.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=cdb44aaf-11e4-458c-96a5-b37d001d099c",
+    "highlights": [
+      "RESTful NLP microservice with tokenizer + keyword weighting",
+      "Compose UI with shareable report export",
+      "CI workflows for backend + Android unit tests"
+    ]
+  },
+  {
+    "name": "Furniture Inventory API",
+    "tagline": "Service\u2011layered Spring Boot API with validation, DTOs, and MySQL persistence.",
+    "stack": [
+      "Java",
+      "Spring Boot",
+      "MySQL",
+      "JUnit"
+    ],
+    "image": "furnAPI.png",
+    "repo": "https://github.com/mickey-40/Furniture-Inventory-API-",
+    "demo": "",
+    "highlights": [
+      "Clean MVC layering + DTO mapping",
+      "Pagination + filter queries",
+      "Integration tests and GitHub Actions"
+    ]
+  },
+  {
+    "name": "Vacation Scheduler (Spring + Angular)",
+    "tagline": "Concurrency, i18n, and Dockerized build for a modernized booking app.",
+    "stack": [
+      "Java",
+      "Spring Boot",
+      "Angular",
+      "Docker"
+    ],
+    "image": "VacSchedulerSA.png",
+    "repo": "https://github.com/mickey-40/Vacation-Scheduler",
+    "demo": "",
+    "highlights": [
+      "Multithreading and time zone conversion",
+      "Containerized with Docker",
+      "Unit/integration tests"
+    ]
+  },
+  {
+    "name": "Vacation Scheduler (Android)",
+    "tagline": "Kotlin + Room DB, MVVM architecture, and RecyclerViews.",
+    "stack": [
+      "Kotlin",
+      "Android Jetpack",
+      "Room",
+      "Compose/Views"
+    ],
+    "image": "VSm.png",
+    "repo": "https://github.com/mickey-40/D308-Mobile-Application-Development-Android/tree/working_branch",
+    "demo": "",
+    "highlights": [
+      "Local Room DB with DAO layer",
+      "MVVM + LiveData pattern",
+      "Unit tests"
+    ]
+  }
+]
